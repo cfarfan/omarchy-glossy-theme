@@ -50,7 +50,9 @@ Check it with `hyprctl reload` followed by `hyprctl configerrors`.
 ## Tuning
 
 The four numbers at the top of `glossy.lua` set the corner radius, corner smoothness, shadow size
-and how far the shadow falls. Omarchy's corner toggle (`omarchy hyprland corners sharp|rounded`)
+and how far the shadow falls. `BLUR` and `PASSES` set how strong the frost is: wider and smoother
+than Omarchy's own, with a little extra saturation, so what's behind turns into soft colour. Bar
+flyouts and plugin popup cards are blurred too (`blur_popups`). Omarchy's corner toggle (`omarchy hyprland corners sharp|rounded`)
 loads after this module, so setting it overrides the corners.
 
 `shell.toml` sets how see-through each shell surface is (`background-alpha`, 0 to 1): lower is

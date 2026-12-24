@@ -5,19 +5,19 @@
 
 [popups]
 # Bar flyouts and plugin popup cards (dropdowns, OSD, the ROG panel...).
-background-alpha = 0.62
+background-alpha = 0.5
 
 [tooltip]
 background-alpha = 0.8
 
 [notifications]
-background-alpha = 0.68
+background-alpha = 0.6
 
 [launcher]
-background-alpha = 0.66
+background-alpha = 0.58
 
 [menu]
-background-alpha = 0.66
+background-alpha = 0.58
 
 [polkit]
 background-alpha = 0.75
