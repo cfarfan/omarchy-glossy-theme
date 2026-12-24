@@ -1,0 +1,23 @@
+# omarchy-glossy-theme: see-through shell surfaces that Hyprland frosts.
+# Linked to ~/.config/omarchy/shell.toml by setup-omarchy-glossy-theme.sh.
+# Only opacity is set here; colors still come from the current theme.
+# Lower = glassier, higher = easier to read over busy wallpapers.
+
+[popups]
+# Bar flyouts and plugin popup cards (dropdowns, OSD, the ROG panel...).
+background-alpha = 0.62
+
+[tooltip]
+background-alpha = 0.8
+
+[notifications]
+background-alpha = 0.68
+
+[launcher]
+background-alpha = 0.66
+
+[menu]
+background-alpha = 0.66
+
+[polkit]
+background-alpha = 0.75

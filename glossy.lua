@@ -41,7 +41,7 @@ require("default.hypr.glass")()
 -- Blur what's behind the shell's see-through surfaces, Omarchy's and the
 -- cfarfan plugins' (omarchy-expose, omarchy-fullscreen-bar, omarchy-snap-preview).
 hl.layer_rule({
-  match = { namespace = "^(omarchy-bar|omarchy-dock|omarchy-menu|omarchy-notifications|omarchy-osd|omarchy-polkit|omarchy-reminders|omarchy-clipboard|omarchy-emojis|omarchy-image-selector|omarchy-keyboard-panel|omarchy-network-qr|omarchy-expose|omarchy-fullscreen-bar|omarchy-snap-preview)$" },
+  match = { namespace = "^(omarchy-bar|omarchy-dock|omarchy-dock-apps|omarchy-dock-preview|omarchy-menu|omarchy-notifications|omarchy-osd|omarchy-polkit|omarchy-reminders|omarchy-clipboard|omarchy-emojis|omarchy-image-selector|omarchy-keyboard-panel|omarchy-network-qr|omarchy-expose|omarchy-fullscreen-bar|omarchy-snap-preview)$" },
   blur = true,
   ignore_alpha = 0.3,
 })

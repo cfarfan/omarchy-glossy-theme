@@ -12,6 +12,9 @@ colours and wallpapers still come from the theme, this changes the shape and the
   [omarchy-fullscreen-bar](https://github.com/cfarfan/omarchy-fullscreen-bar) and
   [omarchy-snap-preview](https://github.com/cfarfan/omarchy-snap-preview) overlays.
 
+- **See-through popups**: bar flyouts and plugin popup cards, menus, the launcher,
+  notifications, tooltips and the polkit prompt, so the blur shows through them too.
+
 Window content stays solid, so text stays easy to read. Blur uses Omarchy's own frosted settings
 and stays off when the session renders on the CPU.
 
@@ -35,6 +38,13 @@ omarchy bar background glassy
 omarchy dock background glassy   # or auto: glassy once the workspace has a window
 ```
 
+For the see-through popups, link the module's `shell.toml` as your shell override (it reloads
+live; if you already have a `~/.config/omarchy/shell.toml`, copy the sections into it instead):
+
+```bash
+ln -s ~/.config/hypr/omarchy-glossy-theme/shell.toml ~/.config/omarchy/shell.toml
+```
+
 Check it with `hyprctl reload` followed by `hyprctl configerrors`.
 
 ## Tuning
@@ -42,6 +52,9 @@ Check it with `hyprctl reload` followed by `hyprctl configerrors`.
 The four numbers at the top of `glossy.lua` set the corner radius, corner smoothness, shadow size
 and how far the shadow falls. Omarchy's corner toggle (`omarchy hyprland corners sharp|rounded`)
 loads after this module, so setting it overrides the corners.
+
+`shell.toml` sets how see-through each shell surface is (`background-alpha`, 0 to 1): lower is
+glassier, higher is easier to read over a busy wallpaper. Colours still come from the theme.
 
 ## License
 
