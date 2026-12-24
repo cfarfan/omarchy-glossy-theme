@@ -54,10 +54,10 @@ local function glossy_blur()
       blur = {
         size = BLUR,
         passes = PASSES,
-        brightness = 0.9,
+        brightness = 0.6,
         contrast = 0.95,
         vibrancy = 0.5,
-        vibrancy_darkness = 0.2,
+        vibrancy_darkness = 0.5,
         noise = 0.015,
         popups = true,
         popups_ignorealpha = 0.3,
